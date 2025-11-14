@@ -29,7 +29,7 @@ Step 3 Built a Blinded Trial Simulator
 I wrote a simulation function that:
 a. Randomly assigns patients to Arm 0 or Arm 1 instead of Placebo/control, treatment/Drug respectively.
 b. Predicts their baseline risk from the model.
-c. Applies a hidden treatment effect only inside the sinumlator.
+c. Applies a hidden treatment effect only inside the simulator.
 d. Simulates survival/death using probabilistic sampling.
 e. Returns:
     Arm (0/1 only — treatment identity hidden)
@@ -44,7 +44,7 @@ a. I ran 200 simulated trials, each with 200 patients.
 b. Result patterns look realistic:
 c. Arm 0 event rate ≈ 0.382
 d. Arm 1 event rate ≈ 0.372
-e. Effect varies slightly across trials
+e. Effect varies slightly across trials.
 f. Looks and behaves like a real randomized controlled trial.
 This demonstrates the simulator is not deterministic and behaves realistically.
 
